@@ -24,7 +24,7 @@ mkdir -pm 755 /etc/apt/keyrings
 # WineHQ 키 다운로드
 wget -O /etc/apt/keyrings/winehq-archive.key https://dl.winehq.org/wine-builds/winehq.key
 
-# 저장소 추가 (Ubuntu 22.04 기준 - 버전이 다르면 아래 설명 참조)
+# 저장소 추가 -- Ubuntu 22.04 기준 - 버전이 다르면 아래 설명 참조
 wget -NP /etc/apt/sources.list.d/ https://dl.winehq.org/wine-builds/ubuntu/dists/$(lsb_release -sc)/winehq-$(lsb_release -sc).sources
 
 apt update
